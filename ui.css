@@ -156,3 +156,13 @@ html.news-open { overflow: hidden; }
   @keyframes news-in { from { transform: translateX(100%); } }
 }
 @media (prefers-reduced-motion: reduce) { .logolink { transition: none; } .logolink:hover { transform: none; } }
+
+/* ---------- clip-path reveal (reveal.js) ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .rv-down { clip-path: inset(0 0 100% 0); }
+  .rv-down.rv-in { clip-path: inset(0 0 0 0); }
+  .turn.photo img.portrait.rv-arch, .portrait.rv-arch { clip-path: inset(100% 0 0 0 round 999px 999px 0 0); }
+  .turn.photo img.portrait.rv-arch.rv-in, .portrait.rv-arch.rv-in { clip-path: inset(0 0 0 0 round 999px 999px 0 0); }
+  .rv.rv-in, .turn.photo img.portrait.rv.rv-in { transition: clip-path var(--t-reveal) var(--ease-out); }
+}
+:root { --t-reveal: 500ms; }

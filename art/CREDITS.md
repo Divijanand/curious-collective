@@ -65,3 +65,4 @@ Illustrations are AI-made placeholders until replaced by student work. Record th
 | tokens/token-block.svg | Vector shapes written as code by an AI assistant (Claude) from the style guide, no image generator | 2026-11-20 | Not applicable | Pending |
 | tokens/token-peak.svg | Vector shapes written as code by an AI assistant (Claude) from the style guide, no image generator | 2026-11-20 | Not applicable | Pending |
 | tokens/token-gem.svg | Vector shapes written as code by an AI assistant (Claude) from the style guide, no image generator | 2026-11-20 | Not applicable | Pending |
+| share.png | Link preview card: text in the site fonts with six of the tiles above, drawn by code written by an AI assistant (Claude), no image generator | 2026-11-29 | Not applicable | Pending |

@@ -43,7 +43,7 @@ window.BOARD = {
     { n: 25, artAlt: "A hill with a picnic blanket and a palm.", name: "Dolores Park", type: "events", summary: "Next hack night and workshops. Date and room to be announced.", link: "events.html" },
     { n: 26, artAlt: "A domed civic building with columns.", activity: "deck", name: "Town Hall", type: "community", summary: "A concern a student shared, and what we found." },
     { n: 27, artAlt: "A boutique storefront with a big window.", name: "Hayes Valley", type: "people", summary: "The leadership team. Headshots and bios will appear here.", link: "about.html" },
-    { n: 28, artAlt: "A light rail car on its track.", name: "Muni Metro", type: "resource", summary: "Email and contact details for the club.", link: "get-involved.html" },
+    { n: 28, artAlt: "A light rail car on its track.", name: "Muni Metro", type: "resource", summary: "Club email and social links are coming soon.", link: "get-involved.html" },
     { n: 29, artAlt: "A Victorian house with front steps.", name: "Noe Valley", type: "people", summary: "Members and contributors. Photos appear only with consent.", link: "about.html" },
     { n: 30, artAlt: "A closed card with a band of fog across it.", name: "Fog Card", type: "chance", summary: "Draw a random challenge, notebook or essay." },
     { n: 31, artAlt: "A warehouse with a large door.", name: "SoMa", type: "people", summary: "Sponsors and partners, each with an exact relationship label.", link: "about.html" }

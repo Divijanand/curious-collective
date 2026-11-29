@@ -83,6 +83,7 @@ html.skel-demo .today .wrap > div, html.skel-demo .entry > div { border-radius: 
 .phead h3 { margin: 0 0 var(--space-2); }
 .plogo { flex: none; width: 80px; height: 80px; }
 .intro { color: var(--muted); max-width: 40em; margin: 0 0 var(--space-6); }
+.linkrow .nolink { margin: 0; }
 .nolink { font-size: .92rem; font-weight: 600; color: var(--muted); margin: var(--space-3) 0 0; }
 .pentry .facts { margin-bottom: var(--space-1); }
 @media (max-width: 520px) { .plogo { width: 64px; height: 64px; } .phead { gap: var(--space-3); } }

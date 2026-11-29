@@ -158,8 +158,8 @@
       var li = vis[Math.floor(Math.random() * vis.length)];
       li.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
       entries.forEach(function (x) { x.classList.remove("picked"); }); void li.offsetWidth; li.classList.add("picked");
-      var a = $("h3 a", li); if (a) a.focus({ preventScroll: true });
-      $("#mlive").textContent = "Picked: " + (a ? a.textContent : "an item") + ".";
+      var h = $("h3", li), a = $("a", h) || h; if (a === h) h.tabIndex = -1; a.focus({ preventScroll: true });
+      $("#mlive").textContent = "Picked: " + h.textContent + ".";
     });
   }
 
@@ -177,7 +177,7 @@
       var R = {
         see: ["Come as a member", "Come to a hack night or a discussion. There is no application.", [["events.html", "See events"], ["board.html", "Play the board"]]],
         build: ["Contribute to a project", "Pick a project idea or propose your own, and plan it with the brief activity on the board.", [["projects.html", "See projects"], ["board.html?sq=22", "Plan a project"]]],
-        write: ["Write or speak", "Pitch an essay, tutorial or conversation, including one that disagrees with us.", [["media.html", "Read the publication"], ["#propose", "Send a pitch"]]],
+        write: ["Write or speak", "Pitch an essay, tutorial or conversation, including one that disagrees with us.", [["media.html", "Read the publication"], ["#propose", "Proposal details"]]],
         doubt: ["Tell us what concerns you", "Your concerns are what our campaign is for. Pin a note and we will investigate.", [["wall.html#add", "Pin a note"], ["wall.html", "See the concern wall"]]]
       }, T = { eve: "Start with one event, or one square on the board (about 30 minutes).", few: "Join a project or pitch an essay and give it a few hours a week.", dep: "Start small: one board square this week, then see how it feels." };
       $("#qf").addEventListener("submit", function (e) {

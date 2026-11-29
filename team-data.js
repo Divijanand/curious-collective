@@ -13,3 +13,4 @@ window.TEAM = [
   { photo: "team/member-03.webp", name: "Abhishri Singhal", role: "Social media and outreach", summary: "Short summary coming soon: what they work on, what they want to learn, and something unexpected.", linkedin: "https://www.linkedin.com/in/abhishri-singhal-054761372/", github: "" },
   { photo: "team/member-02.webp", name: "Ananya Kothari", role: "Social media", summary: "Short summary coming soon: what they work on, what they want to learn, and something unexpected.", linkedin: "https://www.linkedin.com/in/ananyakothari17/", github: "" }
 ];
+(window.CCOk = window.CCOk || {})["team-data.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

@@ -84,3 +84,4 @@ window.BOARD = {
     { text: "Placeholder concern: \"Will employers expect me to know AI tools I have never been taught?\"", finding: "Not investigated yet. This is a sample of how a concern and our finding will appear." }
   ]
 };
+(window.CCOk = window.CCOk || {})["board-data.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

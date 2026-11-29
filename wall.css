@@ -91,3 +91,4 @@ form legend { padding: 0; font-weight: 600; margin-bottom: .4rem; }
 }
 
 #queueEmpty a { display: inline-block; min-height: 24px; padding: .2rem 0; }
+:root { --ok-wall: 1; }  /* keep last: net.js uses it to see that the whole file arrived */

@@ -8,7 +8,7 @@ It writes news-auto.js; the hand-written items in news-data.js are never touched
   python tools/update_news.py            update news-auto.js
   python tools/update_news.py --dry-run  show what would be picked, and write nothing
 """
-import html, json, math, os, re, sys, urllib.request
+import html, json, math, os, re, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -115,6 +115,17 @@ def read_feed(name, url, domains):
     return items
 
 
+def read_with_retry(name, url, domains, waits=(5, 20)):
+    """A feed that times out or errors gets two more tries before it is skipped."""
+    for wait in waits:
+        try:
+            return read_feed(name, url, domains)
+        except Exception as e:
+            print("retrying", name, "in", wait, "s -", e)
+            time.sleep(wait)
+    return read_feed(name, url, domains)
+
+
 def similar(a, b, idf):
     """Same story? Needs several shared words, weighted so that rare words (names, products) count most."""
     shared = a & b
@@ -143,7 +154,7 @@ def main():
     articles, working = [], 0
     for name, url, domains in FEEDS:
         try:
-            got = read_feed(name, url, domains)
+            got = read_with_retry(name, url, domains)
             working += 1
             articles += got
         except Exception as e:                             # one broken feed must not stop the rest

@@ -144,3 +144,4 @@ body { position: relative; }
   .car-bob.moving { animation: carbob .32s ease-in-out infinite; }
   @keyframes carbob { 50% { transform: translateY(-1.6px); } }
 }
+:root { --ok-alive: 1; }  /* keep last: net.js uses it to see that the whole file arrived */

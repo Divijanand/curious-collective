@@ -158,3 +158,4 @@ window.BoardActivities = (function () {
 
   return { temp: temp, prompt: prompt, missing: missing, deck: deck };
 })();
+(window.CCOk = window.CCOk || {})["board-activities.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

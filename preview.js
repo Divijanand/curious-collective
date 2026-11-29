@@ -81,3 +81,4 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
   place();
 })();
+(window.CCOk = window.CCOk || {})["preview.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

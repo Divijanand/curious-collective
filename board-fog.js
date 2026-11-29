@@ -129,3 +129,4 @@ window.BoardFog = (function () {
 
   return { cards: CARDS, fog: fog, alcatraz: alcatraz };
 })();
+(window.CCOk = window.CCOk || {})["board-fog.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

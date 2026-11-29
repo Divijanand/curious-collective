@@ -167,3 +167,4 @@ html.news-open { overflow: hidden; }
   .rv.rv-in, .turn.photo img.portrait.rv.rv-in { transition: clip-path var(--t-reveal) var(--ease-out); }
 }
 :root { --t-reveal: 500ms; }
+:root { --ok-ui: 1; }  /* keep last: net.js uses it to see that the whole file arrived */

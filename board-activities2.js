@@ -229,3 +229,4 @@
     });
   };
 })();
+(window.CCOk = window.CCOk || {})["board-activities2.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

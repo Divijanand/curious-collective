@@ -45,3 +45,4 @@
   .mini li, .mini-token { transition: none; }
   .mini-token.hop span { animation: none; }
 }
+:root { --ok-preview: 1; }  /* keep last: net.js uses it to see that the whole file arrived */

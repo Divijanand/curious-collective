@@ -63,3 +63,4 @@
     window.addEventListener("load", function () { setTimeout(function () { root.classList.remove("skel-demo"); }, 3500); });
   }
 })();
+(window.CCOk = window.CCOk || {})["loader.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

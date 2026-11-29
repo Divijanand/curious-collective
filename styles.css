@@ -174,3 +174,4 @@ button, .btn { transition: transform var(--t-press) ease, background-color 150ms
 .btn:active, button:active:not(:disabled):not([aria-disabled="true"]):not(.flip) { transform: scale(.97); }
 .stepbtn:active, .cell:active, .opt:active:not(:disabled) { transform: scale(.99) !important; }
 @media (prefers-reduced-motion: reduce) { button, .btn { transition: none; } }
+:root { --ok-styles: 1; }  /* keep last: net.js uses it to see that the whole file arrived */

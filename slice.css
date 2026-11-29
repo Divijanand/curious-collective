@@ -162,3 +162,4 @@
 .art-token-block .mini-token[data-shape="block"] span { background-image: var(--tok-block); }
 .art-token-peak .mini-token[data-shape="peak"] span { background-image: var(--tok-peak); }
 .art-token-gem .mini-token[data-shape="gem"] span { background-image: var(--tok-gem); }
+:root { --ok-slice: 1; }  /* keep last: net.js uses it to see that the whole file arrived */

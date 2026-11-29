@@ -20,8 +20,14 @@
   var $ = function (id) { return document.getElementById(id); };
   var wall = $("wall"), live = $("count");
   var state = { mine: [], votes: [], pos: {}, z: 10 };
-  try { var sv = JSON.parse(localStorage.getItem(KEY)); if (sv) Object.keys(state).forEach(function (k) { if (sv[k] !== undefined) state[k] = sv[k]; }); } catch (e) {}
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  try {
+    var sv = JSON.parse(localStorage.getItem(KEY)) || {};
+    if (Array.isArray(sv.mine)) state.mine = sv.mine.filter(function (m) { return m && typeof m.id === "string" && typeof m.text === "string" && KIND[m.kind]; });
+    if (Array.isArray(sv.votes)) state.votes = sv.votes;
+    if (sv.pos && typeof sv.pos === "object") state.pos = sv.pos;
+    if (typeof sv.z === "number") state.z = sv.z;
+  } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); return true; } catch (e) { return false; } }
   function say(m) { live.textContent = ""; setTimeout(function () { live.textContent = m; }, 30); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return Math.abs(h); }
@@ -147,8 +153,14 @@
     if (!$("consent").checked) return fail("Tick the box to confirm a club member will read your note first.", $("consent"));
     window.CCBusy.run(form.querySelector('button[type="submit"]'), function () {
     var name = $("showName").checked ? $("name").value.trim().slice(0, 30) : "";
-    state.mine.push({ id: "m" + Date.now(), kind: form.elements.kind.value, text: t, name: name, status: "pending" });
-    save(); render();
+    var kind = form.elements.kind.value;
+    var twin = state.mine.some(function (m) { return m.kind === kind && m.text === t && m.status === "pending"; });   // the same note twice is pinned once
+    if (!twin) {
+      state.mine.push({ id: "m" + Date.now(), kind: kind, text: t, name: name, status: "pending" });
+      if (!save()) { state.mine.pop(); $("confirm").hidden = true; return fail("Your note couldn\u2019t be saved: the browser\u2019s storage is full or blocked. Your text is still here. Copy it somewhere safe, then try again.", text); }
+    }
+    render();
+    if (window.CCDraft) window.CCDraft.clear([text, $("name"), $("showName")].concat([].slice.call(form.querySelectorAll('input[name="kind"]'))));
     form.reset(); $("nameField").hidden = true; $("left").textContent = 280;
     var c = $("confirm"); c.hidden = false;
     c.textContent = "Thank you. Your note is on the wall with a dashed edge while it waits for review. Only you can see it, and it stays on this device in the prototype.";
@@ -189,3 +201,4 @@
   window.addEventListener("resize", function () { if (wide.matches) layout(); });
   render();
 })();
+(window.CCOk = window.CCOk || {})["wall.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

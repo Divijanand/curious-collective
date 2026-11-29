@@ -16,7 +16,14 @@
 
   /* ---------- state ---------- */
   var state = { pos: 0, token: "disc", field: "undecided", done: [], deck: [], deckIdx: 0, concern: 0, stamps: {}, streak: { n: 0, last: "" }, cvotes: {}, cdeck: [], cidx: 0, fogDone: {}, alcDone: [] };
-  try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) Object.keys(state).forEach(function (k) { if (saved[k] !== undefined) state[k] = saved[k]; }); } catch (e) {}
+  function kind(v) { return Array.isArray(v) ? "array" : v === null ? "null" : typeof v; }
+  try { var saved = JSON.parse(localStorage.getItem(KEY)); if (saved) Object.keys(state).forEach(function (k) { if (kind(saved[k]) === kind(state[k])) state[k] = saved[k]; }); } catch (e) {}
+  /* a square, token or field that no longer exists falls back to the start */
+  if (!SQ[state.pos]) state.pos = 0;
+  if (!B.tokens.some(function (t) { return t.id === state.token; })) state.token = "disc";
+  if (!B.fields[state.field]) state.field = "undecided";
+  state.done = state.done.filter(function (n) { return !!SQ[n]; });
+  if (typeof state.streak.n !== "number") state.streak = { n: 0, last: "" };
   function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   if (window.BoardFog) B.fog = window.BoardFog.cards;
@@ -203,7 +210,19 @@
     $("f").addEventListener("submit", function (e) {
       e.preventDefault();
       window.CCBusy.run($("f").querySelector('button[type="submit"]'), function () {
-      try { var all = JSON.parse(localStorage.getItem("ccBoard.sub") || "[]"); all.push({ k: key, t: $("ta").value.trim(), d: Date.now() }); localStorage.setItem("ccBoard.sub", JSON.stringify(all)); } catch (er) {}
+      var box = $("ta"), text = box.value.trim();
+      try {
+        var all; try { all = JSON.parse(localStorage.getItem("ccBoard.sub") || "[]"); } catch (er) {}
+        if (!Array.isArray(all)) all = [];
+        if (!all.some(function (x) { return x && x.k === key && x.t === text; })) all.push({ k: key, t: text, d: Date.now() });   // sending the same words twice keeps one copy
+        localStorage.setItem("ccBoard.sub", JSON.stringify(all));
+      } catch (er) {
+        var warn = $("saveErr");
+        if (!warn) { warn = document.createElement("p"); warn.id = "saveErr"; warn.className = "error"; warn.setAttribute("role", "alert"); $("f").appendChild(warn); }
+        warn.textContent = "This couldn\u2019t be saved: the browser\u2019s storage is full or blocked. Your text is still in the box. Copy it somewhere safe, then try again.";
+        return;
+      }
+      if (window.CCDraft) window.CCDraft.clear([box]);
       cardBody.innerHTML = band(s) + '<h2 id="cardTitle">Thank you</h2><p>' + doneMsg + '</p><div class="actions"><button class="btn primary" type="button" data-close>Close</button></div>';
       focusTitle(); say("Submitted. " + doneMsg);
       });
@@ -370,3 +389,4 @@
   if (location.hash === "#passport") setTimeout(passport, 500);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { placeToken(state.pos); });
 })();
+(window.CCOk = window.CCOk || {})["board.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

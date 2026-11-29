@@ -12,7 +12,7 @@
   var last = -1;
   function read() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function update() {
-    var s = read(), done = (s.done || []).filter(function (n) { return DOABLE.indexOf(n) > -1; }).length, stamps = Object.keys(s.stamps || {}).length;
+    var s = read(), done = (Array.isArray(s.done) ? s.done : []).filter(function (n) { return DOABLE.indexOf(n) > -1; }).length, stamps = Object.keys(s.stamps || {}).length;
     a.querySelector(".ct").dataset.shape = s.token || "disc";
     a.querySelector(".val").setAttribute("stroke-dasharray", (C * done / DOABLE.length).toFixed(1) + " " + C.toFixed(1));
     a.querySelector(".cn").textContent = done + "/" + DOABLE.length;

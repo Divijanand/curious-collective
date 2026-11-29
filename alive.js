@@ -96,7 +96,7 @@
         { t: "AI agents", sq: [[19, "Presidio"], [21, "Sutro Tower"], [22, "Twin Peaks"]], d: "Give a model tools, test what it does, and plan a real project." },
         { t: "Responsible deployment", sq: [[23, "Golden Gate Bridge"], [10, "Town Hall"]], d: "The questions to answer before anything ships, and the community's own views." }
       ];
-      var done = (state().done || []);
+      var done = [].concat(state().done || []);
       var panel = document.createElement("div"); panel.className = "pathpanel"; panel.id = "pathPanel"; panel.setAttribute("role", "region"); panel.setAttribute("aria-live", "polite"); panel.setAttribute("aria-label", "Step details");
       path.insertAdjacentElement("afterend", panel);
       $$("li", path).forEach(function (li, i) {
@@ -191,3 +191,4 @@
     }
   }
 })();
+(window.CCOk = window.CCOk || {})["alive.js"] = 1;  /* keep last: net.js uses it to see that the whole file arrived */

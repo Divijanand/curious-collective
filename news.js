@@ -20,7 +20,7 @@
   dlg.id = "newsPanel"; dlg.className = "newspanel"; dlg.setAttribute("aria-labelledby", "newsTitle");
   dlg.innerHTML = '<div class="newsin"><div class="newshead"><h2 id="newsTitle">AI news</h2><button type="button" class="newsclose">Close</button></div>' +
     '<p class="newsnote">' + (auto.checked
-      ? 'Checked daily, last on <time datetime="' + esc(auto.checked) + '">' + day(auto.checked) + "</time>. Stories marked automatic were covered by at least two outlets. The headline is the first outlet\u2019s own, and nobody at the club has checked it."
+      ? 'Checked daily, last on <time datetime="' + esc(auto.checked) + '">' + day(auto.checked) + "</time>." + (Date.now() - new Date(auto.checked + "T12:00:00") > 3 * 864e5 ? " The daily check seems to have stopped, so newer stories may be missing." : "") + " Stories marked automatic were covered by at least two outlets. The headline is the first outlet\u2019s own, and nobody at the club has checked it."
       : 'Picked by hand. Sources checked <time datetime="' + esc(data.checked) + '">' + day(data.checked) + "</time>.") + "</p><ol>" +
     items.map(function (n) {
       return '<li><time datetime="' + esc(n.date) + '">' + day(n.date) + "</time>" + (n.auto ? ' <span class="newstag">Automatic</span>' : "") + "<h3>" + esc(n.title) + "</h3>" + (n.text ? "<p>" + esc(n.text) + "</p>" : "") + '<p class="newssrc">' + (n.sources.length > 1 ? "Sources: " : "Source: ") +

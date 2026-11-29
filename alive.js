@@ -25,7 +25,7 @@
   if (window.TEAM) $$(".team").forEach(function (ul) {
     ul.removeAttribute("aria-busy");
     ul.innerHTML = window.TEAM.map(function (m, i) {
-      var who = m.name === "Name coming soon" ? "team member " + (i + 1) : m.name;
+      var who = m.name === "Name Surname" ? "team member " + (i + 1) : m.name;
       var link = /^https:\/\//.test(m.linkedin)
         ? '<a class="li-link" href="' + esc(m.linkedin) + '" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile of ' + esc(who) + ' (opens in a new tab)">LinkedIn</a>'
         : '<span class="li-soon">LinkedIn link coming soon</span>';

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn: The Curious Collective</title>
+<meta name="description" content="Notebooks and learning paths from Python basics to AI agents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23183B30%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23BA7D51%27/%3E%3C/svg%3E">
+<meta name="theme-color" content="#183B30">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="slice.css">
+<link rel="stylesheet" href="alive.css">
+<link rel="stylesheet" href="ui.css">
+<script src="loader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap">
+<a class="mark" href="index.html">The Curious Collective</a>
+<nav class="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="learn.html" aria-current="page">Learn</a></li><li><a href="media.html">Media</a></li><li><a href="events.html">Events</a></li><li><a href="get-involved.html">Get involved</a></li></ul></nav>
+</div></header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Learn</h1><p>Hands-on notebooks you can run in a browser. Pick a level, check the prerequisites, and start. Everything here is a placeholder until the real notebooks are linked.</p></div></section>
+<section class="section" aria-label="The board"><div class="wrap"><div class="callout"><p>New: explore all of this as a game. <a href="board.html">Open the board</a>, roll the dice, and land on a notebook, essay or person.</p></div></div></section>
+<section class="section" aria-labelledby="pa"><div class="wrap">
+<h2 id="pa">A suggested path</h2>
+<ol class="path">
+<li>Python and data basics</li><li>Machine learning</li><li>Deep learning</li><li>LLM systems</li><li>AI agents</li><li>Responsible deployment</li>
+</ol>
+<p>Not on this path? Start from your field instead: business, biology, humanities and more. Each notebook says who it is for.</p>
+</div></section>
+<section class="section" aria-labelledby="nbs"><div class="wrap">
+<h2 id="nbs">Notebooks</h2>
+<div class="filters" role="group" aria-label="Filter by level">
+<button type="button" aria-pressed="true" data-f="all">All levels</button>
+<button type="button" aria-pressed="false" data-f="Beginner">Beginner</button>
+<button type="button" aria-pressed="false" data-f="Intermediate">Intermediate</button>
+<button type="button" aria-pressed="false" data-f="Advanced">Advanced</button>
+</div>
+<p id="count" class="sr" aria-live="polite" style="position:absolute;left:-9999px"></p>
+<ul class="entries" id="list"><li class="entry" data-level="Beginner"><div><h3><a href="#">Placeholder: Python for the curious</a></h3><span class="chip">Beginner</span></div><div><p>A first notebook that gets you running code and reading data.</p>
+<dl class="facts"><dt>Time</dt><dd>45 minutes</dd><dt>You should know</dt><dd>Nothing</dd><dt>Tools</dt><dd>A browser, a Google account</dd><dt>Cost</dt><dd>Free</dd><dt>Good for</dt><dd>Any major</dd></dl>
+<div class="linkrow"><a href="#">Open in Colab</a><a href="#">View on GitHub</a></div></div></li><li class="entry" data-level="Intermediate"><div><h3><a href="#">Placeholder: Machine learning for biology</a></h3><span class="chip">Intermediate</span></div><div><p>Train a simple model on a small dataset and check whether you can trust it.</p>
+<dl class="facts"><dt>Time</dt><dd>90 minutes</dd><dt>You should know</dt><dd>Basic Python</dd><dt>Tools</dt><dd>Colab</dd><dt>Cost</dt><dd>Free</dd><dt>Good for</dt><dd>Biology and health</dd></dl>
+<div class="linkrow"><a href="#">Open in Colab</a><a href="#">View on GitHub</a></div></div></li><li class="entry" data-level="Advanced"><div><h3><a href="#">Placeholder: Build your first agent</a></h3><span class="chip">Advanced</span></div><div><p>Wire a language model to a few tools and watch where it breaks.</p>
+<dl class="facts"><dt>Time</dt><dd>2 hours</dd><dt>You should know</dt><dd>Python, calling an API</dd><dt>Tools</dt><dd>Colab, an API key</dd><dt>Cost</dt><dd>Free tier available</dd><dt>Good for</dt><dd>CS and engineering</dd></dl>
+<div class="linkrow"><a href="#">Open in Colab</a><a href="#">View on GitHub</a></div></div></li>
+</ul></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<p>The AI Agents Club at SFSU. Learn, question, build. Student-run, open to every major.</p>
+<p><a href="get-involved.html">Join the club</a><br><a href="get-involved.html#propose">Propose a project</a><br><a href="get-involved.html#contact">Contact us</a></p>
+</div></footer>
+<div class="wrap note">Draft site. Some photos, bios, events, notebooks and articles are still placeholders.</div>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filters button'),items=document.querySelectorAll('#list > li'),count=document.getElementById('count');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    var f=b.dataset.f,n=0;
+    items.forEach(function(li){var show=f==='all'||li.dataset.level===f;li.hidden=!show;if(show)n++});
+    count.textContent=n+' notebook'+(n===1?'':'s')+' shown';
+  })});
+})();
+</script>
+<script src="art.js"></script>
+<script src="companion.js"></script>
+<script src="alive.js"></script>
+<script src="road-art.js"></script>
+<script src="road.js"></script>
+<script src="news-data.js"></script>
+<script src="news-auto.js"></script>
+<script src="news.js"></script>
+</body>
+</html>

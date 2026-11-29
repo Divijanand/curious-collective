@@ -1,0 +1,47 @@
+/* Homepage board preview. Colors match board.css; the mini board is decorative, the text beside it carries the content. */
+.pv { padding: clamp(2.5rem, 6vw, 4.5rem) 0; --learn: #A9C4AE; --question: #D9A57B; --build: #A9BCC9; --tile: #F7F4EC; --board-bg: #1F4A3C; }
+.pv .wrap { display: grid; grid-template-columns: 1fr minmax(280px, 440px); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
+.pv h2 { font: 400 clamp(1.8rem, 3.4vw, 2.6rem)/1.15 var(--serif); margin: 0 0 .75rem; }
+.pv p { margin: 0 0 1.25rem; max-width: 32em; }
+.pv-actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.pv-actions button { cursor: pointer; font: 600 1rem var(--sans); }
+.pv .btn[aria-disabled="true"] { opacity: .55; cursor: progress; }
+.pv-pause { background: transparent; border: 0; color: var(--fg); text-decoration: underline; text-underline-offset: 3px; padding: .5rem; }
+.pv-result { margin-top: 1.5rem; min-height: 6.5rem; padding: 1rem 1.1rem; background: var(--surface); border-radius: 8px; max-width: 32em; }
+.pv-result p { margin: 0 0 .5rem; }
+.pv-result strong { font: 500 1.25rem/1.2 var(--serif); }
+.pv-result a { color: var(--copper-text); font-weight: 600; text-underline-offset: 3px; }
+
+/* Mini board */
+.mini { position: relative; width: 100%; aspect-ratio: 1; background: var(--board-bg); padding: 6px; border-radius: 10px; box-shadow: 0 0 0 5px var(--surface), 0 0 0 6px var(--fg); }
+.mini ol { list-style: none; margin: 0; padding: 0; width: 100%; height: 100%; display: grid; grid-template: repeat(9, 1fr) / repeat(9, 1fr); gap: 3px; }
+.mini li { border-radius: 3px; background: var(--tile); position: relative; overflow: hidden; transition: background-color .25s, transform .25s cubic-bezier(.3,1.5,.5,1); }
+.mini li::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 26%; background: var(--surface); }
+.mini li[data-type="learn"]::before { background: var(--learn); }
+.mini li[data-type="question"]::before { background: var(--question); }
+.mini li[data-type="build"]::before { background: var(--build); }
+.mini li[data-type="chance"] { background: var(--fg); }
+.mini li[data-type="chance"]::before { background: var(--copper-light); }
+.mini li[data-type="resource"], .mini li[data-type="utility"], .mini li[data-type="tax"] { background: var(--surface); }
+.mini li[data-type="resource"]::before, .mini li[data-type="utility"]::before { background: var(--fg); }
+.mini li[data-type="start"], .mini li[data-type="jail"], .mini li[data-type="park"], .mini li[data-type="rest"] { background: var(--copper-light); }
+.mini li[data-type="start"]::before, .mini li[data-type="jail"]::before, .mini li[data-type="park"]::before, .mini li[data-type="rest"]::before { background: var(--fg); }
+.mini li[data-type="community"], .mini li[data-type="events"] { background: #E8D3BE; }
+.mini li[data-on="1"] { transform: translateY(-3px); box-shadow: 0 3px 0 rgba(0,0,0,.3); z-index: 2; }
+.mini-center { position: absolute; inset: calc(6px + 11.11% + 3px); background: var(--bg); border-radius: 6px; display: grid; place-content: center; text-align: center; padding: .75rem; gap: .35rem; }
+.mini-center .t { font: 400 clamp(1.1rem, 3.2vw, 1.7rem)/1.1 var(--serif); }
+.mini-center .k { font-size: .85rem; font-weight: 600; color: var(--muted); }
+.mini-token { position: absolute; left: 0; top: 0; width: 22px; height: 22px; z-index: 5; pointer-events: none; transition: transform .22s cubic-bezier(.3,1.4,.5,1); }
+.mini-token span { display: block; width: 100%; height: 100%; border-radius: 50%; background: var(--copper); filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1px #fff) drop-shadow(0 2px 0 rgba(0,0,0,.4)); }
+.mini-token.hop span { animation: pvhop .22s ease-out; }
+@keyframes pvhop { 50% { transform: translateY(-10px) scale(1.1); } }
+
+@media (max-width: 860px) {
+  .pv .wrap { grid-template-columns: 1fr; }
+  .mini { max-width: 440px; }
+  .pv-actions .btn, .pv-pause { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mini li, .mini-token { transition: none; }
+  .mini-token.hop span { animation: none; }
+}

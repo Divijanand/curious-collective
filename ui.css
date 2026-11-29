@@ -1,0 +1,158 @@
+/* Shared interface rules, loaded last: spacing scale, responsive buttons, skeletons and busy states.
+   Numbers come from charles-design-tips, charles-polish and charles-ux-animation. */
+:root {
+  --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem; --space-5: 1.5rem; --space-6: 2rem; --space-7: 3rem;
+  --skel: #D7D7C8; --skel-hi: #E9E7DB;
+}
+
+/* ---------- type finish ---------- */
+body { -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
+input, select, textarea { font-size: max(1rem, 16px); }          /* 16px stops phones zooming into fields */
+
+/* ---------- headings sit closer to what they introduce than to what came before ---------- */
+.section h2, .section > .wrap > h2, .section h2.h { margin-bottom: var(--space-4); }
+.ways h2 { margin-bottom: var(--space-5); }
+.people h2 { margin-bottom: var(--space-2); }
+.people > .wrap > p { margin-bottom: var(--space-6); }
+.more h2 { margin-bottom: var(--space-3); }
+
+/* ---------- buttons: label fills about half the height, sides get twice the top and bottom ---------- */
+.btn, .card .btn, .quick-row .btn, .mediatools .btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em;
+  font-family: var(--sans); font-weight: 600; font-size: 1rem; line-height: 1.4;
+  padding: .625em 1.25em; min-height: 44px; text-align: center; cursor: pointer;
+}
+.quick-row .btn { font-size: .94rem; padding: .55em 1.1em; }
+.filters button, .mediatools .filters button, .view-switch button, .peekbtn, .me, .queue .acts button {
+  font-size: .95rem; line-height: 1.4; padding: .5em 1.05em; min-height: 40px;
+}
+.pv-pause { min-height: 40px; padding: .5em .6em; line-height: 1.4; }
+.tokens label, .votes label, .kinds label { min-height: 40px; display: inline-flex; align-items: center; line-height: 1.4; }
+.tokens label { gap: .4rem; }
+@media (hover: none), (pointer: coarse) {                         /* fingers get at least 44px */
+  .filters button, .view-switch button, .peekbtn, .me, .pv-pause, .queue .acts button, .tokens label, .votes label, .kinds label, .li-link, .turn.again, .field-pick select { min-height: 44px; }
+}
+@media (max-width: 520px) {                                       /* on phones the main actions span the column */
+  .actions, .pv-actions, .head-actions { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-3); }
+  .actions > .btn, .pv-actions > .btn, .head-actions > .btn, #quiz .btn, #form > .btn, .dice-row > .btn, .wall-section .btn { width: 100%; }
+  .pv-actions > .pv-pause { align-self: center; }
+  .card .actions { flex-direction: column; }
+}
+.btn:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+
+/* ---------- busy buttons: same size, spinner in place of the label ---------- */
+.is-busy { position: relative; color: transparent !important; cursor: progress; }
+.is-busy::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 1.15em; height: 1.15em; margin: -.575em 0 0 -.575em;
+  border-radius: 50%; border: 2.5px solid currentColor; border-color: var(--copper-light) var(--copper-light) var(--copper-light) var(--copper-text);
+  animation: spin .6s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---------- skeletons: the same size and shape as what is coming ---------- */
+@keyframes shimmer { from { background-position: 180% 0; } to { background-position: -80% 0; } }
+.skel, img.is-loading, .ring:empty, .mini ol:empty, html.skel-demo img,
+html.skel-demo .mcard, html.skel-demo .wall .n, html.skel-demo .sq, html.skel-demo .mini li, html.skel-demo .today .wrap > div, html.skel-demo .peek, html.skel-demo .entry > div {
+  background: linear-gradient(100deg, var(--skel) 40%, var(--skel-hi) 50%, var(--skel) 60%) 0 0 / 260% 100% !important;
+}
+.skel { display: block; border-radius: 6px; }
+img.is-loading { color: transparent; }
+.cardart { aspect-ratio: 16 / 9; height: auto; }                  /* space is held before the picture arrives */
+@media (prefers-reduced-motion: no-preference) {
+  .skel, img.is-loading, .ring:empty, .mini ol:empty, html.skel-demo img,
+  html.skel-demo .mcard, html.skel-demo .wall .n, html.skel-demo .sq, html.skel-demo .mini li, html.skel-demo .today .wrap > div, html.skel-demo .peek, html.skel-demo .entry > div { animation: shimmer 1.4s linear infinite !important; }
+  img.has-loaded { animation: arrive .2s ease-out; }
+  @keyframes arrive { from { opacity: .35; } }
+}
+/* in preview mode the content inside a skeleton is hidden, its space is kept */
+html.skel-demo .mcard > *, html.skel-demo .wall .n > *, html.skel-demo .sq > *, html.skel-demo .today .wrap > div > *, html.skel-demo .peek > *, html.skel-demo .entry > div > * { visibility: hidden; }
+html.skel-demo img { object-position: -9999px 0; border-color: transparent; }
+html.skel-demo .mcard { border-radius: 999px 999px 8px 8px; }
+html.skel-demo .today .wrap > div, html.skel-demo .entry > div { border-radius: 8px; }
+
+/* skeleton cards used before the team list and the concern wall are built */
+.team .sk-card .skel.arch-sk { aspect-ratio: 3 / 4; border-radius: 999px 999px 0 0; margin-bottom: .9rem; }
+.team .sk-card .skel.line { height: 1.1rem; width: 75%; margin-bottom: .45rem; }
+.team .sk-card .skel.line.short { height: .85rem; width: 50%; }
+.wall .sk-note { min-height: 220px; border-radius: 4px; }
+
+/* Member project cards */
+.phead { display: flex; gap: var(--space-4); align-items: flex-start; }
+.phead h3 { margin: 0 0 var(--space-2); }
+.plogo { flex: none; width: 80px; height: 80px; }
+.intro { color: var(--muted); max-width: 40em; margin: 0 0 var(--space-6); }
+.nolink { font-size: .92rem; font-weight: 600; color: var(--muted); margin: var(--space-3) 0 0; }
+.pentry .facts { margin-bottom: var(--space-1); }
+@media (max-width: 520px) { .plogo { width: 64px; height: 64px; } .phead { gap: var(--space-3); } }
+
+/* the stage line already says the status, so the chip above it is not repeated, and the line stays on one row */
+.entry .chip:has(+ .stageline) { display: none; }
+.pentry .stageline { flex-wrap: nowrap; gap: .2rem; margin-top: .25rem; font-size: .74rem; }
+.pentry .stageline li { padding: .15rem .45rem; white-space: nowrap; }
+@media (max-width: 520px) { .pentry .stageline { flex-wrap: wrap; } }
+
+img.plogo { border-radius: 18px; object-fit: cover; display: block; }
+
+/* Projects: flagship and AI on our terms */
+.flag-section { padding: 0 0 clamp(2rem, 5vw, 3.5rem); }
+.flag { display: grid; grid-template-columns: 1.6fr 1fr; gap: var(--space-6); align-items: center; padding: clamp(1.25rem, 4vw, 2.5rem); background: #F7F4EC; border: 2px dashed var(--fg); border-radius: 14px; }
+.flag h2 { font: 400 clamp(1.8rem, 3.4vw, 2.6rem)/1.15 var(--serif); margin: 0 0 var(--space-3); }
+.flag p { margin: 0 0 var(--space-4); max-width: 36em; }
+.flag .stageline { margin: 0; }
+.flag-actions { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-3); }
+.aot { background: var(--fg); color: var(--bg); padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
+.aot h2 { font: 400 clamp(2.2rem, 5vw, 3.6rem)/1.1 var(--serif); margin: 0 0 var(--space-3); }
+.aot-lede { font-size: 1.2rem; max-width: 36em; margin: 0 0 var(--space-6); color: #D9E2DC; }
+.loop { list-style: none; counter-reset: step; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-5); margin: 0 0 var(--space-6); padding: 0; }
+.loop li { counter-increment: step; display: flex; flex-direction: column; gap: var(--space-2); padding-top: var(--space-4); border-top: 4px solid rgba(241, 238, 229, .28); }
+.loop li::before { content: counter(step); font: 400 1.7rem/1 var(--serif); color: var(--copper-light); }
+.loop li[data-s="now"] { border-top-color: var(--copper-light); }
+.loop strong { font: 500 1.4rem/1.2 var(--serif); }
+.loop span { color: #D9E2DC; }
+.loop em { margin-top: auto; align-self: flex-start; font-style: normal; font-size: .85rem; font-weight: 600; padding: .2rem .7rem; border-radius: 999px; border: 1.5px solid rgba(241, 238, 229, .45); }
+.loop li[data-s="now"] em { background: var(--copper-light); border-color: var(--copper-light); color: var(--fg); }
+.aot .btn.aot-main { background: var(--bg); color: var(--fg); border: 1.5px solid var(--bg); border-radius: 999px; text-decoration: none; }
+.aot .btn.aot-alt { color: var(--bg); border: 1.5px solid var(--bg); border-radius: 999px; text-decoration: none; }
+.aot .btn.aot-main:hover { background: var(--copper-light); border-color: var(--copper-light); }
+.aot .btn.aot-alt:hover { background: var(--bg); color: var(--fg); }
+.aot :focus-visible { outline-color: var(--bg); }
+@media (max-width: 860px) { .flag { grid-template-columns: 1fr; } .loop { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .loop { grid-template-columns: 1fr; } .flag .stageline { flex-wrap: wrap; } }
+
+/* both profile links on the back of a team card */
+.mlinks { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.li-link.gh { background: transparent; color: var(--fg); border: 1.5px solid var(--fg); }
+
+/* project logos that go somewhere */
+.logolink { flex: none; display: block; border-radius: 18px; line-height: 0; transition: transform var(--t-press, 120ms) var(--ease-out, ease-out); }
+.logolink:hover { transform: translateY(-3px) rotate(-3deg); }
+.logolink:active { transform: scale(.95); }
+span.plogo.soon { display: grid; place-content: center; text-align: center; border: 2px dashed var(--muted); border-radius: 18px; color: var(--muted); font-size: .85rem; font-weight: 600; line-height: 1.25; }
+
+/* AI news sidebar */
+.newsbtn, .newsclose { font: 600 .95rem/1.4 var(--sans); padding: .5em 1.05em; min-height: 40px; border-radius: 999px; border: 1.5px solid var(--fg); background: transparent; color: var(--fg); cursor: pointer; }
+.newsbtn:hover, .newsclose:hover { background: var(--fg); color: var(--bg); }
+.newsbtn:active, .newsclose:active { transform: scale(.97); }
+.newspanel { position: fixed; inset: 0 0 0 auto; width: min(420px, 100%); height: 100%; height: 100dvh; max-width: 100%; max-height: none; margin: 0; padding: 0; border: 0; border-left: 2px dashed var(--fg); background: var(--bg); color: var(--fg); overflow-y: auto; overscroll-behavior: contain; }
+.newspanel::backdrop { background: rgba(24, 59, 48, .45); }
+.newsin { padding: var(--space-5); min-height: 100%; }
+.newshead { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); }
+.newshead h2 { font: 400 2rem/1.15 var(--serif); margin: 0; }
+.newsnote { color: var(--muted); font-size: .92rem; margin: var(--space-3) 0 var(--space-4); }
+.newspanel ol { list-style: none; margin: 0; padding: 0; }
+.newspanel li { padding: var(--space-5) 0; border-top: 1px solid rgba(24, 59, 48, .25); }
+.newspanel li time { font-size: .85rem; font-weight: 600; color: var(--muted); }
+.newspanel h3 { font: 500 1.25rem/1.3 var(--serif); margin: var(--space-1) 0 var(--space-2); }
+.newspanel li p { margin: 0; font-size: .98rem; line-height: 1.55; }
+.newspanel .newssrc { margin-top: var(--space-2); font-size: .9rem; }
+.newstag { margin-left: var(--space-2); font-size: .75rem; font-weight: 600; padding: .1rem .5rem; border-radius: 999px; border: 1.5px solid var(--muted); color: var(--muted); }
+.newssrc a { display: inline-block; min-height: 24px; font-weight: 600; }
+html.news-open { overflow: hidden; }
+@media (hover: none), (pointer: coarse) { .newsbtn, .newsclose { min-height: 44px; } }
+@media (prefers-reduced-motion: no-preference) {
+  .newspanel[open] { animation: news-in var(--t-open, 260ms) var(--ease-out, cubic-bezier(.32, .72, 0, 1)) backwards; }
+  @keyframes news-in { from { transform: translateX(100%); } }
+}
+@media (prefers-reduced-motion: reduce) { .logolink { transition: none; } .logolink:hover { transform: none; } }

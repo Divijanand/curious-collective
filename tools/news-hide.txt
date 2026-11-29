@@ -1,0 +1,2 @@
+# To remove an automatic story from the site, add one word, phrase or link per line.
+# Any story whose headline or links contain it is removed on the next update and is not added again.

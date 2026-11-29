@@ -1,0 +1,93 @@
+/* Concern wall. Institute palette; note tints are all light enough for forest text (above 8:1). */
+:root { --worry: #EBD5C0; --hope: #D3E3D7; --question: #D6E0E8; --tile: #F7F4EC; }
+.sr { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+[hidden] { display: none !important; }
+.head-actions { margin-top: 1.25rem; }
+.btn { cursor: pointer; font: 600 1rem var(--sans); }
+.btn.primary { background: var(--fg); color: var(--bg); }
+.wall-section { padding: 0 0 3rem; }
+.wall-tools { display: flex; flex-wrap: wrap; gap: .75rem 2rem; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; }
+.filters button { font: 600 1rem var(--sans); padding: .5rem 1.1rem; border-radius: 999px; border: 1.5px solid var(--fg); background: transparent; color: var(--fg); cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.filters button:hover { background: var(--surface); }
+.filters button[aria-pressed="true"]:hover { background: var(--fg); }
+.hint, .note-proto { color: var(--muted); font-size: .95rem; margin: 0; max-width: 30em; }
+.note-proto { margin-top: 1rem; }
+
+/* The wall: a cork-free pinboard in forest green */
+.wall { position: relative; background: #1F4A3C; border-radius: 12px; padding: 1rem; box-shadow: 0 0 0 6px var(--surface), 0 0 0 7px var(--fg); display: grid; gap: 1rem; }
+.wall.free { display: block; min-height: 640px; overflow: hidden; touch-action: pan-y; }
+.n { position: relative; background: var(--tile); color: var(--fg); border-radius: 4px; padding: 1.5rem 1rem 1rem; box-shadow: 0 4px 0 rgba(0,0,0,.28); display: flex; flex-direction: column; gap: .5rem; }
+.n[data-kind="worry"] { background: var(--worry); }
+.n[data-kind="hope"] { background: var(--hope); }
+.n[data-kind="question"] { background: var(--question); }
+.wall.free .n { position: absolute; width: 250px; cursor: grab; transform: rotate(var(--r, 0deg)); }
+.wall.free .n.drag { cursor: grabbing; transform: rotate(0deg) scale(1.03); box-shadow: 0 14px 0 rgba(0,0,0,.25); transition: none; }
+.n:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.n .pin { position: absolute; top: -7px; left: 50%; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--copper); box-shadow: 0 2px 0 rgba(0,0,0,.35); }
+.n .kind { margin: 0; font-weight: 700; font-size: .95rem; }
+.n .txt { margin: 0; font: 400 1.12rem/1.35 var(--serif); }
+.n .by { margin: 0; color: var(--muted); font-size: .92rem; }
+.n .nfoot { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: auto; padding-top: .25rem; }
+.me { font: 600 .95rem var(--sans); padding: .35rem .8rem; border-radius: 999px; border: 1.5px solid var(--fg); background: transparent; color: var(--fg); cursor: pointer; min-height: 36px; }
+.me[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+.me:hover { background: var(--copper-light); }
+.me[aria-pressed="true"]:hover { background: var(--fg); }
+.st { font-size: .85rem; font-weight: 600; padding: .15rem .6rem; border-radius: 999px; background: #fff; border: 1.5px solid var(--fg); }
+.st.answered { background: var(--copper-light); }
+.n details { font-size: .95rem; }
+.n summary { cursor: pointer; font-weight: 600; color: var(--copper-text); text-underline-offset: 3px; }
+.n details p { margin: .4rem 0 0; }
+.n[data-pending="1"] { border: 2px dashed var(--fg); }
+.n .wait { margin: 0; font-size: .88rem; font-weight: 600; }
+.n:hover, .n:focus-within { z-index: 20; }
+
+/* Form */
+.add-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: start; }
+.add-grid h2 { margin-top: 0; }
+form fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
+form legend { padding: 0; font-weight: 600; margin-bottom: .4rem; }
+.kinds { display: flex; flex-wrap: wrap; gap: .5rem; }
+.kinds input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.kinds label { display: inline-block; padding: .45rem 1rem; border: 1.5px solid var(--fg); border-radius: 999px; cursor: pointer; font-weight: 500; }
+.kinds input:checked + label { background: var(--fg); color: var(--bg); }
+.kinds input:focus-visible + label { outline: 3px solid var(--fg); outline-offset: 2px; }
+.field { margin-bottom: 1rem; }
+.field > label { display: block; font-weight: 600; margin-bottom: .35rem; }
+.field textarea, .field input[type="text"] { width: 100%; font: 400 1.05rem var(--sans); padding: .65rem .75rem; border: 1.5px solid var(--fg); border-radius: 6px; background: #fff; color: var(--fg); }
+.field textarea { min-height: 7rem; }
+.field.check { display: flex; gap: .6rem; align-items: flex-start; }
+.field.check input { width: 22px; height: 22px; margin-top: .15rem; accent-color: var(--fg); flex: none; }
+.field.check label { font-weight: 500; margin: 0; }
+.help { margin: .3rem 0 0; font-size: .9rem; color: var(--muted); }
+.error { margin: .4rem 0 0; font-weight: 600; color: #8A2B1F; }
+.proto { font-size: .92rem; color: var(--muted); }
+.confirm { margin-top: 1rem; padding: .9rem 1rem; background: var(--hope); border-radius: 8px; font-weight: 500; }
+.confirm:focus-visible { outline: 3px solid var(--fg); }
+
+/* Review demo */
+.demo { max-width: 46em; }
+.demo summary { cursor: pointer; font: 500 1.3rem var(--serif); }
+.queue { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 1rem; }
+.queue li { padding: 1rem; background: var(--surface); border-radius: 8px; }
+.queue blockquote { margin: 0 0 .6rem; font: italic 400 1.1rem/1.35 var(--serif); }
+.queue .s { font-weight: 600; margin: 0 0 .6rem; }
+.queue .acts { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.queue .acts button, .queue .acts select { font: 600 .95rem var(--sans); padding: .45rem .9rem; border-radius: 999px; border: 1.5px solid var(--fg); background: transparent; color: var(--fg); cursor: pointer; min-height: 40px; }
+.queue .acts select { background: #fff; border-radius: 6px; font-weight: 500; }
+.queue .acts button:hover { background: var(--fg); color: var(--bg); }
+
+@media (max-width: 860px) {
+  .add-grid { grid-template-columns: 1fr; }
+  .wall.free { display: grid; min-height: 0; overflow: visible; }
+  .wall-tools .hint { display: none; }
+  .me, .filters button { min-height: 44px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .n { transition: box-shadow .15s, transform .15s; }
+  .wall .n { animation: pin .45s cubic-bezier(.3,1.4,.5,1) backwards; animation-delay: calc(var(--i, 0) * 45ms); }
+  @keyframes pin { from { opacity: 0; transform: translateY(-14px) rotate(var(--r, 0deg)); } }
+}
+
+#queueEmpty a { display: inline-block; min-height: 24px; padding: .2rem 0; }

@@ -1,0 +1,51 @@
+# Once a day: update the AI news, save it, and publish the site to GitHub Pages.
+# Needs, once: repository Settings > Pages > Source > "GitHub Actions".
+name: Daily AI news
+
+on:
+  schedule:
+    - cron: "17 15 * * *"      # 15:17 UTC: early morning in San Francisco
+  workflow_dispatch:           # the "Run workflow" button
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update the news
+        if: github.event_name != 'push'
+        run: python3 tools/update_news.py
+
+      - name: Save the update
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news-auto.js
+          git diff --cached --quiet || { git commit -m "Daily AI news" && git push; }
+
+      # The site is still published if the news step failed; the run shows as failed so someone notices.
+      - uses: actions/configure-pages@v5
+        if: ${{ !cancelled() }}
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ !cancelled() }}
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        if: ${{ !cancelled() }}

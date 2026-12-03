@@ -1,7 +1,41 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "items": [
+    {
+      "date": "2026-12-03",
+      "added": "2026-12-03",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+          "headline": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+          "headline": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "added": "2026-12-02",

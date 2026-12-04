@@ -1,7 +1,41 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "items": [
+    {
+      "date": "2026-12-04",
+      "added": "2026-12-04",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "sources": [
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
+          "headline": "Bitcoin hits two-year low over AI encryption fears"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+          "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "added": "2026-12-04",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "headline": "Fears over OpenAI missing revenue targets prompt tech sell-off"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+          "headline": "Fears over OpenAI's revenue target weighs on Nasdaq futures"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "added": "2026-12-03",

@@ -1,7 +1,24 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-05",
+      "added": "2026-12-06",
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+          "headline": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+          "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "added": "2026-12-04",

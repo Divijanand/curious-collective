@@ -1,7 +1,51 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "added": "2026-12-08",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+          "headline": "Anthropic bans using Claude chatbot to crack encryption systems"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "added": "2026-12-08",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "headline": "New York Times sues SpaceX over Grok copyright infringement"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+          "headline": "New York Times sues Elon Musk’s AI company for copyright infringement"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+          "headline": "New York Times sues SpaceX to stop Grok from stealing news in real time"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "added": "2026-12-06",

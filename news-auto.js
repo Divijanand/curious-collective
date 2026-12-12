@@ -1,7 +1,24 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "items": [
+    {
+      "date": "2026-12-11",
+      "added": "2026-12-11",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+          "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "added": "2026-12-09",
@@ -196,28 +213,6 @@ window.NEWS_AUTO = {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
           "headline": "Amazon releases open-weight AI model as potential China crackdown looms"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "added": "2026-11-30",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-          "headline": "Amazon launches AI office apps to challenge Microsoft and Google"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-          "headline": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-          "headline": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft"
         }
       ]
     }

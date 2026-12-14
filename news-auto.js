@@ -1,7 +1,24 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "items": [
+    {
+      "date": "2026-12-12",
+      "added": "2026-12-13",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "headline": "Researchers derailed AI cyberattacks with video games"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "added": "2026-12-11",
@@ -196,23 +213,6 @@ window.NEWS_AUTO = {
           "name": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
           "headline": "Canada warns some public websites may go offline after AI cyber threats"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "added": "2026-12-02",
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "sources": [
-        {
-          "name": "WIRED",
-          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-          "headline": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-          "headline": "Amazon releases open-weight AI model as potential China crackdown looms"
         }
       ]
     }

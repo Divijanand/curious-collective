@@ -1,7 +1,24 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-13",
+  "checked": "2026-12-15",
   "items": [
+    {
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "added": "2026-12-13",
@@ -196,23 +213,6 @@ window.NEWS_AUTO = {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
           "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "added": "2026-12-02",
-      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-          "headline": "Canada warns some public websites may go offline after detecting AI enabled cyber attack"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o",
-          "headline": "Canada warns some public websites may go offline after AI cyber threats"
         }
       ]
     }

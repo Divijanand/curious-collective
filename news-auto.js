@@ -1,7 +1,46 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "items": [
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-16",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+          "headline": "Four states sue US and Chinese AI giants in demand for safety oversight"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
+          "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-16",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "headline": "You can talk to Muse on Meta’s AI smart glasses now"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "headline": "Muse arrives on Meta AI glasses in the US"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "added": "2026-12-15",
@@ -179,40 +218,6 @@ window.NEWS_AUTO = {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
           "headline": "Fears over OpenAI's revenue target weighs on Nasdaq futures"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "added": "2026-12-03",
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-          "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
-          "headline": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "added": "2026-12-03",
-      "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
-          "headline": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-          "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
         }
       ]
     }

@@ -1,7 +1,41 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "items": [
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-17",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "headline": "Mistral takes aim at China’s open AI dominance with two new models"
+        },
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+          "headline": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-17",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
+          "headline": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "added": "2026-12-16",
@@ -184,40 +218,6 @@ window.NEWS_AUTO = {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
           "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "added": "2026-12-04",
-      "title": "Bitcoin hits two-year low over AI encryption fears",
-      "sources": [
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no",
-          "headline": "Bitcoin hits two-year low over AI encryption fears"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-          "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "added": "2026-12-04",
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-          "headline": "Fears over OpenAI missing revenue targets prompt tech sell-off"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-          "headline": "Fears over OpenAI's revenue target weighs on Nasdaq futures"
         }
       ]
     }

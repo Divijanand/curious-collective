@@ -1,7 +1,46 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "items": [
+    {
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "sources": [
+        {
+          "name": "WIRED",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "headline": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "headline": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "headline": "Anthropic wants to solve biology. It needs scientists’ help."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "headline": "Google’s hard stance on AI search in schools just cost it $1 billion"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "headline": "Google scraps plan to force schools to allow AI summaries to use search"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "added": "2026-12-17",
@@ -179,45 +218,6 @@ window.NEWS_AUTO = {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
           "headline": "Anthropic bans using Claude chatbot to crack encryption systems"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "added": "2026-12-08",
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-          "headline": "New York Times sues SpaceX over Grok copyright infringement"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-          "headline": "New York Times sues Elon Musk’s AI company for copyright infringement"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-          "headline": "New York Times sues SpaceX to stop Grok from stealing news in real time"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "added": "2026-12-06",
-      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
-          "headline": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-          "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
         }
       ]
     }

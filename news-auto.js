@@ -1,7 +1,41 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "items": [
+    {
+      "date": "2026-12-21",
+      "added": "2026-12-21",
+      "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+          "headline": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry"
+        },
+        {
+          "name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+          "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "added": "2026-12-21",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+          "headline": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "added": "2026-12-18",
@@ -179,45 +213,6 @@ window.NEWS_AUTO = {
           "name": "The Verge",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
           "headline": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "added": "2026-12-09",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-          "headline": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-          "headline": "Google is rolling out its Gemini AI agent for work"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "added": "2026-12-08",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-          "headline": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-          "headline": "Anthropic blocks Claude from cybersecurity research that could crack encryption"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-          "headline": "Anthropic bans using Claude chatbot to crack encryption systems"
         }
       ]
     }

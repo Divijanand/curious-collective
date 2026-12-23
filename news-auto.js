@@ -1,7 +1,24 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "items": [
+    {
+      "date": "2026-12-22",
+      "added": "2026-12-23",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "headline": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "headline": "Friend’s AI pendant is now $999 per month"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "added": "2026-12-21",
@@ -196,23 +213,6 @@ window.NEWS_AUTO = {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
           "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "added": "2026-12-09",
-      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-          "headline": "OpenAI announces ChatGPT interventions to limit potentially harmful situations"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-          "headline": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others"
         }
       ]
     }

@@ -1,6 +1,6 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "items": [
     {
       "date": "2026-12-22",

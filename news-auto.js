@@ -1,7 +1,24 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "items": [
+    {
+      "date": "2026-12-24",
+      "added": "2026-12-26",
+      "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+          "headline": "Fear among doctors after AI found to abandon medical advice as patients push back"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "headline": "Study finds AI chatbots abandon safe medical advice when users push back"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "added": "2026-12-23",
@@ -196,23 +213,6 @@ window.NEWS_AUTO = {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
           "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "added": "2026-12-11",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-          "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-          "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model"
         }
       ]
     }

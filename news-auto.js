@@ -1,7 +1,24 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "added": "2026-12-29",
+      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "headline": "Cyber-attackers steal code linked to Google’s Gemini AI models"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "headline": "Google says attacker stole code of Gemini AI models in cyber breach"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "added": "2026-12-28",
@@ -196,23 +213,6 @@ window.NEWS_AUTO = {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
           "headline": "Muse arrives on Meta AI glasses in the US"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "added": "2026-12-15",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-          "headline": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-          "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
         }
       ]
     }

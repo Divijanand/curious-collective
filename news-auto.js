@@ -1,7 +1,24 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "items": [
+    {
+      "date": "2026-12-28",
+      "added": "2026-12-28",
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "headline": "Trump says he will not veto bill to toughen controls on AI chip exports"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "added": "2026-12-26",
@@ -196,23 +213,6 @@ window.NEWS_AUTO = {
           "name": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
           "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "added": "2026-12-13",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-          "headline": "Researchers derailed AI cyberattacks with video games"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-          "headline": "Researchers found that video games like Tetris can hinder AI cyberattacks"
         }
       ]
     }

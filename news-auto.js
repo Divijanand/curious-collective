@@ -1,7 +1,41 @@
 /* Written by tools/update_news.py. Do not edit: to remove a story, add a word or link to tools/news-hide.txt */
 window.NEWS_AUTO = {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-29",
+      "added": "2026-12-30",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+          "headline": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "added": "2026-12-30",
+      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+          "headline": "Anthropic turns off cybersecurity test after AI scanned users’ desktops"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+          "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "added": "2026-12-29",
@@ -174,45 +208,6 @@ window.NEWS_AUTO = {
           "name": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o",
           "headline": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "added": "2026-12-16",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-          "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-          "headline": "Four states sue US and Chinese AI giants in demand for safety oversight"
-        },
-        {
-          "name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
-          "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "added": "2026-12-16",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-          "headline": "You can talk to Muse on Meta’s AI smart glasses now"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-          "headline": "Muse arrives on Meta AI glasses in the US"
         }
       ]
     }
